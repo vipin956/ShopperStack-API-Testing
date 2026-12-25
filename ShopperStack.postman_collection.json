@@ -17,7 +17,7 @@
             "header": [],
             "body": {
               "mode": "raw",
-              "raw": "{\r\n  \"city\": \"Chennai\",\r\n  \"country\": \"India\",\r\n  \"email\": \"Vipin.k956@gmail.com\",\r\n  \"firstName\": \"Vipin\",\r\n  \"gender\": \"MALE\",\r\n  \"lastName\": \"Kumar\",\r\n  \"password\": \"Tekpyramid@123\",\r\n  \"phone\": 9876543212,\r\n  \"state\": \"Karnataka\",\r\n  \"zoneId\": \"ALPHA\"\r\n}",
+              "raw": "{\r\n  \"city\": \"Chennai\",\r\n  \"country\": \"India\",\r\n  \"email\": \"V.k9@gmail.com\",\r\n  \"firstName\": \"Vipin\",\r\n  \"gender\": \"MALE\",\r\n  \"lastName\": \"Kumar\",\r\n  \"password\": \"tek@123\",\r\n  \"phone\": 9876543212,\r\n  \"state\": \"Karnataka\",\r\n  \"zoneId\": \"ALPHA\"\r\n}",
               "options": {
                 "raw": {
                   "language": "json"
